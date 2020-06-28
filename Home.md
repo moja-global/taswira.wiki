@@ -4,10 +4,10 @@ For more information about my project, please see the [`README`](https://github.
 
 ## Table of Contents
 
-* [Application Architecture]()
+* [Application Architecture](https://github.com/moja-global/GSoC.FLINT.Visualisation_Tool/wiki/Application-Architecture)
 * Pitches<sup>1</sup>:
-  * [Use Terracotta to serving raster data]()
-  * [Use Dash for the front-end]()
+  * [Use Terracotta to serving raster data](https://github.com/moja-global/GSoC.FLINT.Visualisation_Tool/wiki/Pitch:-Use-Terracotta-to-Serve-Raster-Data)
+  * [Use Dash for the front-end](https://github.com/moja-global/GSoC.FLINT.Visualisation_Tool/wiki/Pitch:-Use-Dash-for-the-front-end)
 
 ***
 
